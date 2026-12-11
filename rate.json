@@ -1,8 +1,8 @@
 {
-  "rate30": 7.21,
-  "rate15": 6.5,
-  "week": "2026-12-03",
+  "rate30": 7.23,
+  "rate15": 6.51,
+  "week": "2026-12-10",
   "source": "Freddie Mac Primary Mortgage Market Survey",
   "url": "https://www.freddiemac.com/pmms",
-  "fetched": "2026-12-04T22:23Z"
+  "fetched": "2026-12-11T09:49Z"
 }
